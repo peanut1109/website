@@ -1,0 +1,63 @@
+* {
+  text-align: center;
+}
+
+header, footer { 
+  padding: 50px 50px; 
+  background-color: #f3e8ff; /* 연한 보라색 배경 */
+}
+
+.subtitle { 
+  margin: 0; 
+  color: #666; 
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 1%;
+  gap: 30px; 
+}
+
+.card {
+  height: 150px;
+  width: 200px;
+  border-radius: 16px;
+  background: linear-gradient(#ff7ab6, #7a67ff);
+    
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+  
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+}
+
+#A {
+  background-image: url('https://cdn.travie.com/news/photo/202505/54296_39721_226.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#B {
+  background-image: url('https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MTdfNDYg%2FMDAxNzU1Mzg3NTg1OTk4.ZuvnhfxLgilmHW1qhPaycJ3EWQHa0tr973b96o1DYOwg.resLdgX1FVm_871MdvDcelYZk3lJ8GFfILIoozyn4zEg.PNG%2F%257BE264EFEE-2E16-4651-BEDB-C47F13729B97%257D.png&type=a340');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#C {
+  background-image: url('https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA0MThfMjk4%2FMDAxNzQ0OTIwNDc3NTI0.yuIOjQRYznPB6zqNsH2-4xN2lqVIOpyKI5-EqG1jTvsg.7hl7ZNGo3iChGVVpjxq2byhpUBX8EIwBrb2U9-JkU_kg.JPEG%2F1_2.jpg&type=a340');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 보너스: hover */
+.card:hover {
+  transform: translateY(-4px);
+  transition: transform .15s ease;
+}
